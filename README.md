@@ -6,15 +6,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=8FFFE0&center=true&vCenter=true&width=600&lines=B.Sc.+Computer+Science+Student;Java+%7C+Spring+Boot+%7C+React;Building+projects+and+learning+every+day" alt="Typing SVG" />
 
+Java | Spring Boot | MySQL | HTML | CSS | JavaScript | React
+
 </div>
 
 ---
 
 ## 👩‍💻 About Me
-
-<table>
-<tr>
-<td width="60%" valign="middle">
 
 - 🎓 B.Sc. Computer Science student at **PSGR Krishnammal College for Women**
 - 💻 Aspiring **Java Full Stack Developer**
@@ -23,14 +21,6 @@
 - 🤝 Open to learning and collaborating
 - 📍 Coimbatore, India
 
-</td>
-<td width="40%" align="center" valign="middle">
-
-<img src="./github_profile_assets/developer.png" width="100%" alt="Developer illustration" />
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -61,15 +51,17 @@
 <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
 </p>
 
+
 ### 🛠️ IDE and Tools
 
 <p align="center">
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
 </p>
+
 
 ---
 
@@ -84,29 +76,21 @@
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=archana-laxsini&show_icons=true&hide_border=true&bg_color=090824&title_color=A78BFA&text_color=FFFFFF&icon_color=8FFFE0" alt="GitHub Stats" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=archana-laxsini&show_icons=true&hide_border=true&bg_color=090824&title_color=A78BFA&text_color=FFFFFF&icon_color=8FFFE0&ring_color=8FFFE0" alt="GitHub Stats"/>
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=archana-laxsini&hide_border=true&background=090824&ring=A78BFA&fire=8FFFE0&currStreakLabel=FFFFFF" alt="GitHub Streak" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=archana-laxsini&background=090824&ring=A78BFA&fire=8FFFE0&currStreakLabel=FFFFFF&currStreakNum=FFFFFF&sideLabels=FFFFFF&sideNums=FFFFFF&dates=C5C5D2&stroke=6C3BC5&hide_border=true" alt="GitHub Streak"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=archana-laxsini&layout=compact&hide_border=true&bg_color=090824&title_color=A78BFA&text_color=FFFFFF" alt="Top Languages" />
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=archana-laxsini&theme=discord&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub Trophies" />
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=archana-laxsini&layout=compact&hide_border=true&bg_color=090824&title_color=A78BFA&text_color=FFFFFF" alt="Top Languages"/>
 
 </div>
+
 
 ---
 
