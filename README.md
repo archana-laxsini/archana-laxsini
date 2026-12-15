@@ -4,7 +4,7 @@
 
 ### Aspiring Java Full Stack Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=8FFFE0&center=true&vCenter=true&width=600&lines=B.Sc.+Computer+Science+Student;Java+%7C+Spring+Boot+%7C+React;Building+projects+and+learning+every+day" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=8FFFE0&center=true&vCenter=true&width=600&lines=B.Sc.+Computer+Science+Student;Building+projects+and+learning+every+day" alt="Typing SVG" />
 
 Java | Spring Boot | MySQL | HTML | CSS | JavaScript | React
 
